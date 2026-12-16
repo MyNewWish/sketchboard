@@ -1,0 +1,5 @@
+# Visual companion mockups and session state
+.brainstorm/
+
+# Personal Claude Code settings
+.claude/settings.local.json
