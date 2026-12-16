@@ -4,6 +4,9 @@ A scratch board for rough ideas and products we might build. Ideas start here
 as loose notes. The good ones get polished into designs and become GitHub
 issues someone can act on.
 
+There is no code here. Each idea gets built in its own repo; this one only
+holds the designs and the issues that track them.
+
 ## Workflow
 
 This repo uses [Claude Code](https://claude.com/claude-code) skills, mostly
