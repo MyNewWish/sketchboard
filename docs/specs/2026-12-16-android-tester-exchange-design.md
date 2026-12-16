@@ -1,7 +1,7 @@
 # Android tester exchange: design
 
 Date: 2026-12-16
-Status: draft, awaiting approval
+Status: awaiting approval
 Target repo: a new open-source repo (not yet created)
 
 ## Intent and why
@@ -56,6 +56,10 @@ These would make it a failure even if it technically works:
 - Low traffic, low data. It must fit comfortably in a free tier.
 - Gmail-only sign-in (`@gmail.com`). Developers whose Play support email is on
   their own domain can't list. The user accepted this.
+- **Only apps with a public Play page can be listed.** Apps that are only in
+  closed testing, with no public store page, are not supported (the user's
+  decision). This may exclude some developers who are still in their first
+  closed test.
 - Play Store pages have no official API. The site reads the public HTML of
   `https://play.google.com/store/apps/details?id=<package>`, so the reader must
   tolerate layout changes and fail clearly when it can't parse a page.
@@ -85,11 +89,15 @@ These would make it a failure even if it technically works:
    `https://play.google.com/store/apps/details?id=com.mynewwish.bearbright`.
 2. The site fetches that page on the server and reads the app name, icon, short
    description and developer contact email.
-3. If the developer email doesn't match the signed-in Gmail (case-insensitive),
+3. If the page can't be fetched or isn't public ("not found", a consent page,
+   blocked, or unparseable), the listing is refused with a clear message saying
+   that only apps with a public Play page are supported. There's no manual
+   fallback.
+4. If the developer email doesn't match the signed-in Gmail (case-insensitive),
    the listing is refused with a clear message.
-4. If they match and the user has at least 10 points, the app is listed and
+5. If they match and the user has at least 10 points, the app is listed and
    10 points are deducted.
-5. The app page shows the closed-test join link,
+6. The app page shows the closed-test join link,
    `https://play.google.com/apps/testing/<package>`, next to the Install button.
 
 ### Installing (becoming a tester)
@@ -105,11 +113,6 @@ These would make it a failure even if it technically works:
 - *Claude's call:* a tester can undo an Install until the owner confirms them.
   Confirms, and the points they gave, are permanent.
 
-> **Open question (awaiting the user):** closed-test-only apps usually have no
-> public Play page, so the auto-fill and email check may fail for most users.
-> Proposed: try the Play page first; if it isn't public, the developer types in
-> the name and description, and the listing is marked "self-listed" with no
-> ownership check.
 
 ### Confirming
 
@@ -171,6 +174,7 @@ all in one place.
 - Points: start with 10, a listing costs 10, and confirms earn points.
 - 14 installs is a recommendation, not enforced.
 - Feedback stays in Google Play and is never stored on the site.
+- Only apps with a public Play page can be listed, with no manual-entry fallback.
 - Apps are never removed. Ranking is as described above, with the two top-tier
   groups alternating.
 - Hosting: Cloudflare Pages + Workers + D1. Open source.
