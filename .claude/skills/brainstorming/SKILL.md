@@ -29,15 +29,17 @@ why?
 
 Before you start implementing, you must, in order:
 
-1. Lay out the approaches in a message of their own, and have your
+1. Search for existing alternatives and list them for your human
+   partner (see Check what already exists).
+2. Lay out the approaches in a message of their own, and have your
    human partner pick one (see Lay out the approaches).
-2. Write the design doc, short or full (see Size the Work).
-3. Get their approval of that doc.
-4. Commit the approved doc to `docs/specs/` (see the HARD-GATE below).
+3. Write the design doc, short or full (see Size the Work).
+4. Get their approval of that doc.
+5. Commit the approved doc to `docs/specs/` (see the HARD-GATE below).
 
 If nothing is open when you write your first message and there's one
-sensible way, steps 1 to 3 happen in that message (see Your First
-Message).
+sensible way, steps 2 to 4 happen in that message (see Your First
+Message); still search for alternatives first and list them there.
 
 If the whole change fits in a message (the actual lines you'd add or
 edit, a fix or a tweak), showing it is the design. Show the change, say
@@ -189,6 +191,21 @@ beats a question.
 would help, go look: deeper into their codebase or project, their own
 files and data, or the web. Say what you looked for and what you found.
 
+**Check what already exists.** Once you understand what they want, and
+before you lay out the approaches, search the web for existing products,
+services, open-source projects and communities that already do it, or
+most of it. Use more than one search and look at code hosts like GitHub
+too. In its own message, list what you found in a short table: name
+with link, format (app, website, library, group), whether it's free,
+and how it does the part that matters most here. Then say plainly what
+their idea would add that these don't, and say whether it still looks
+worth building or whether using or contributing to one of them would
+serve them better. Ask whether to carry on. If they decide it's not
+worth building, still write the doc, mark it shelved, and stop there.
+Say that you only read what the services say about themselves, unless
+you checked further. Skip this only for a change to something that
+already exists, where nothing outside could replace it.
+
 **Lay out the approaches.** Once you understand what they want, and
 before you write anything up, put the ways of building it in a message
 of its own. Come up with several real alternatives and drop the weak
@@ -271,6 +288,8 @@ from without going back to your human partner. Cover:
 - intent and the why
 - goals, non-goals, anti-goals
 - constraints
+- existing alternatives: what you found, with links, what this adds
+  over them, and the decision about building it anyway
 - approaches (above)
 - the parts of the how they decided, as they decided them
 - what's left to the builder
