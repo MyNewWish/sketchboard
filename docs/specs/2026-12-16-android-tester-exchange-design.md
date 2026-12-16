@@ -1,7 +1,7 @@
 # Android tester exchange: design
 
 Date: 2026-12-16
-Status: approved 2026-12-16
+Status: approved 2026-12-16; shelved, likely not worth building (see Existing alternatives)
 Target repo: a new open-source repo (not yet created)
 
 ## Intent and why
@@ -19,6 +19,35 @@ confirmed by the app's owner.
 
 Success: a developer with no testers can list an app, get 12+ real testers
 through the exchange, and pass Google's requirement without paying anything.
+
+## Existing alternatives
+
+Checked on 2026-12-16, after the design was approved. Several services already
+do this, and some are free peer-to-peer exchanges. Because of that, the idea is
+**shelved: likely no need to build it.**
+
+| Service | Format | Free? | How testing is checked |
+|---|---|---|---|
+| [TheClosedTest](https://www.producthunt.com/products/theclosedtest-get-12-testers-free/launches) ([repo](https://github.com/neerajlovecyber/TheClosedTest-apk)) | Android app | Says 100% free | Daily screenshot proof |
+| [TestTrack](https://github.com/almasumdev/testtrack) | Android app, code on GitHub | Free | "Crews" of developers test each other's apps; daily proof from real usage |
+| [PeerPlay](https://peerplayapp.com/) | Website | Free one-for-one swap | Not clear |
+| [TestDuo](https://play.google.com/store/apps/details?id=com.testduo.app) | Android app | Free, no coins | Pairs developers to test each other |
+| [Testers Community](https://groups.google.com/g/testers-community/about) | Google Group plus an app | Free | Test 3 apps to earn credits |
+| [TesterExchange](https://testerexchange.com/) | Website | Paid, or free if you test | Not clear |
+
+Many paid tester sellers also exist on Fiverr and Upwork.
+
+**What this design would add:** it's web-only, so testers don't need a helper
+app. Listing requires the Play page's developer email to match the login Gmail.
+"Tested" means the owner confirms they received feedback, instead of the site
+collecting screenshots or usage data. All data is public, and the browse order
+alternates almost-done apps with new ones.
+
+**If this is ever picked up again:** start by reading TestTrack (free, open
+source, the same idea). Contributing to it may beat starting over.
+
+These notes come from the services' own descriptions in search results.
+Licenses and how well each service works were not checked.
 
 ## Goals
 
