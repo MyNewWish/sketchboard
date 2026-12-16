@@ -1,7 +1,7 @@
 # Android tester exchange: design
 
 Date: 2026-12-16
-Status: awaiting approval
+Status: approved 2026-12-16
 Target repo: a new open-source repo (not yet created)
 
 ## Intent and why
