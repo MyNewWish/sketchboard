@@ -33,7 +33,7 @@ Before you start implementing, you must, in order:
    human partner pick one (see Lay out the approaches).
 2. Write the design doc, short or full (see Size the Work).
 3. Get their approval of that doc.
-4. Hand off to `/to-spec` (see the HARD-GATE below).
+4. Commit the approved doc to `docs/specs/` (see the HARD-GATE below).
 
 If nothing is open when you write your first message and there's one
 sensible way, steps 1 to 3 happen in that message (see Your First
@@ -55,11 +55,9 @@ In an existing project, or when they've given you context (a spec, a plan,
 a handoff, files they pointed at, earlier conversation), dig in before your
 first message. Read what they referred to and the code or material it
 connects to, and keep reading until you can explain how the relevant
-parts work today and what this change would touch. This repo follows
-Matt Pocock's skills: if `GLOSSARY.md` or ADRs (`docs/adr/`) exist, read
-the ones in the area you're touching, use the glossary's terms in your
-messages and the design doc, and treat accepted ADRs as decisions
-already made. Never ask what the
+parts work today and what this change would touch. Read the existing
+design docs in `docs/specs/` that touch the same idea, and treat what
+they settled as decided. Never ask what the
 project or their context already answers, or reopen what they've
 already decided.
 
@@ -99,7 +97,7 @@ Move the work forward, with one of these:
   sensible way: end with the short design itself (the approach, a line on
   why the others don't fit, and the design in a few lines) and ask them
   to approve it. Their approval covers the approach and the design: write
-  the short design doc as approved and hand off to `/to-spec`.
+  the short design doc as approved and commit it.
   Specs are often incomplete, so confirm before you build on one.
 - **They haven't:** if there's a project to read, what you find usually
   turns a loose request into specific decisions: say what you found and
@@ -127,7 +125,7 @@ brainstorming:
   out. Then "If that
   sounds right, say so and I'll run with it." If they say so, that's
   their approval of the approach and the design: write the short design
-  doc as you stated it and hand off to `/to-spec`. If they tell you instead
+  doc as you stated it and commit it. If they tell you instead
   to skip the questions or just build it, this skill is done: state any
   significant how-it-gets-made choice (platform, language, medium) in
   one plain line, then do what they asked through the normal workflow.
@@ -320,14 +318,10 @@ and the gate goes with it. A spike they said yes to may be built; it
 stays labeled throwaway, and keeping what it produced is a new request
 that comes back through this gate.
 
-After the design doc is approved, the next step is `/to-spec`, not
-building. `/to-spec` turns this conversation into a spec with user
-stories and publishes it to the issue tracker; it doesn't interview
-again, so everything the design settled must already be said in this
-conversation or the design doc. Tell your human partner the design is
-ready and ask them to run `/to-spec` (it only starts when they type it).
-Its usual next step is `/to-tickets` to break the spec into issues.
-Invoke no other skill and build nothing in the meantime.
+The approved design doc in `docs/specs/` is the end product. It must
+stand on its own: everything the conversation settled goes in the doc.
+Mark it approved, commit it, and tell your human partner it's done.
+Invoke no other skill and build nothing.
 </HARD-GATE>
 
 ## Red Flags
