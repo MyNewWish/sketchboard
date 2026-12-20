@@ -243,6 +243,31 @@ Tools, all as big icon buttons with no text:
   string-light dot.
 - **Undo,** many steps.
 
+## Minimum for Christmas Day
+
+Agreed with the user on 2026-12-20. Build these first, in roughly this
+order, so there is a playable game at every step:
+
+1. The random yard with decoys.
+2. Placing a box, with the fairness check.
+3. Painting on the seeker's view: color picker, fill, fat brush, undo.
+4. The 3-minute search with the wrong-tag penalty.
+5. The reveal tour.
+6. The scoreboard, with names, colors and seeker turns.
+
+If time runs short, cut from the end of this list first:
+
+1. Settings screen (use the defaults)
+2. Stamps and the thin brush
+3. Hint
+4. Pairs
+5. Best-hider award
+6. Replay from a link
+
+With about a week of building and five days left on 2026-12-20, the
+minimum must be playable by 23 Dec, leaving time for one family playtest
+before Christmas.
+
 ## Balance and the first playtest
 
 These are constants to tune after one family playtest, not decisions now:
