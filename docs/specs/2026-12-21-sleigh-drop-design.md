@@ -12,7 +12,8 @@ Related: [Christmas family game ideas](2026-12-18-christmas-family-game-ideas-de
 
 A Christmas arcade game for two people competing side by side on one screen,
 plus a one-player mode. Santa flies over a rooftop skyline, and each player
-moves their sleigh and drops presents down chimneys. The game speeds up over
+moves their sleigh and drops presents down chimneys, chasing good things and
+jumping over bad ones. The game speeds up over
 a 3-minute round, and players can send a snowball "bomb" to slow their
 opponent or play a slow-down card on their own side.
 
@@ -111,7 +112,7 @@ switch sides.
 - **Layout:** chosen in the menu. It defaults to left-right on a wide
   screen and up-down on a tall one.
 - **Each lane shows:** the score, the current streak multiplier, held
-  power-ups (up to 2) and the round timer.
+  items to send (up to 2), active effects and the round timer.
 - **One-player mode** uses the full screen as a single lane.
 
 ## How it plays
@@ -149,16 +150,73 @@ They arrive gradually as the speed rises:
 - **Reindeer:** they fly across the lane below the sleigh. A present that
   hits one bounces off and counts as a miss. *(Claude's call.)*
 
-### Power-ups
+### Pickups (good and bad things in the sky)
 
-| Item | How you get it | What it does |
+The user chose the full set below on 2026-12-21. Pickups replace the earlier
+idea of earning a random bomb or slow card from coins and streaks. Coins are
+now only points, and the streak only drives the multiplier.
+*(Claude's call: one way to get items keeps it simple.)*
+
+**How they move (the user's rules):**
+- **Good things are hard to catch.** They flutter in the sky band in quick
+  zig-zags and dodge a little when the sleigh comes near. You have to chase
+  them. Each stays only 3–4 s before zooming off the top of the screen, so a
+  player who doesn't move never gets one.
+- **Bad things are skipped by jumping.** They fly straight at the sleigh's
+  height from the front of the lane. Moving left or right doesn't really
+  help; you jump over them.
+- **Don't stand still.** Bad things aim at any sleigh that hasn't moved for
+  2 s. *(Claude's call: this was option A of three; the snow-cover options B
+  and C were not chosen.)*
+- **Telling them apart without reading:** good things for you glow gold,
+  things to send glow blue, and bad things have a spiky red outline and a
+  warning wobble.
+
+**Good things for you.** They take effect the moment you catch one.
+
+| Item | Effect | Duration |
 |---|---|---|
-| 💣 Snowball bomb | Random item from a 3-perfect streak or every 10 coins | Sent to the opponent's lane, where a big cartoon snowball splat covers part of the view for 3 s |
-| 🐢 Slow card | Same | Your own lane runs at half speed for 5 s |
+| 🎯 Big chimney | Your chimneys get wider | 8 s |
+| 🎁 Small gift | Your present gets smaller, so it fits more easily | 8 s |
+| 🧲 Magnet | Your present curves toward the nearest chimney | 5 s |
+| 🌬️ Calm air | No wind on your side | 8 s |
+| ✖️2 Double points | Every drop scores ×2 | 8 s |
+| ⭐ Streak shield | Your next miss doesn't reset your streak | One miss |
+| 🪙 Coin shower | A burst of coins for you to grab | Instant |
+| 🐢 Slow card | Your side runs at half speed | 5 s |
 
-- **Holding and using:** a player holds up to 2 items and uses the oldest
-  first with their power-up key.
-- **One-player mode:** only slow cards drop, since there's no one to bomb.
+**Things to send to your opponent.** You hold up to 2 and send the oldest
+first with your send key.
+
+| Item | Effect on them | Duration |
+|---|---|---|
+| 🔍 Tiny chimney | Their chimneys get narrower | 6 s |
+| 📦 Big gift | Their present gets bigger and harder to fit | 6 s |
+| 💣 Snowball splat | A cartoon snowball covers part of their view | 3 s |
+| 🌪️ Gust | Strong wind on their side | 5 s |
+| 🙃 Flip | Their left and right swap | 4 s |
+
+**Bad things.** These hit you if you don't jump over them.
+
+| Item | Effect | Duration |
+|---|---|---|
+| 🧊 Ice ball | Freeze: you can't move or drop | 2 s |
+| 🎀 Gift thief | Your next present's points go to your opponent | One drop |
+| 🪨 Coal lump | Your next drop is coal instead of a present | One drop |
+| 🐌 Snail cloud | Your side speeds up | 4 s |
+| 🌀 Dizzy star | Your left and right swap | 3 s |
+| 💨 Smoke puff | Covers your view | 2 s |
+
+**Rules:**
+- **The same effect twice** restarts its timer rather than stacking.
+  Opposite effects cancel: Small gift against Big gift, Big chimney against
+  Tiny chimney. *(Claude's call.)*
+- **Active effects** show as small icons with a shrinking ring around them
+  in the lane's corner.
+- **One-player mode:** things to send don't appear, and Gift thief just
+  loses that present's points.
+- **How often each item appears** is a tuning constant. Bad things become
+  more frequent as the speed rises.
 
 ### Scoring
 
@@ -198,7 +256,7 @@ they stopped. A countdown of 3, 2, 1 runs before play resumes.
 
 ## Controls
 
-| | Left | Right | Drop | Jump | Use power-up |
+| | Left | Right | Drop | Jump | Send item |
 |---|---|---|---|---|---|
 | Player 1 | `A` | `D` | `S` | `W` | `Q` |
 | Player 2 | `←` | `→` | `↓` | `↑` | `Enter` |
@@ -208,7 +266,7 @@ they stopped. A countdown of 3, 2, 1 runs before play resumes.
   the left-hand keys, so players change seats between rounds (see Rounds and
   matches). This was said in the conversation, and the user didn't object.
 - **Touch:** on a touchscreen each lane shows five big buttons (left, right,
-  drop, jump, power-up). In the up-down layout, the top lane's buttons and
+  drop, jump, send). In the up-down layout, the top lane's buttons and
   text are flipped 180° so two players can face each other across a tablet
   lying flat.
 - **Key combinations** must be checked on ordinary laptop keyboards, so that
