@@ -1,7 +1,7 @@
 # Sleigh Drop: design
 
 Date: 2026-12-21
-Status: draft, awaiting approval
+Status: approved 2026-12-21
 Working name: Sleigh Drop. "Santa's Sleigh Drop" already exists on itch.io,
 so the final name is open.
 Target repo: a new repo (not yet created)
