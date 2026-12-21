@@ -1,7 +1,7 @@
 # Christmas paint-and-hide: design
 
 Date: 2026-12-18
-Status: draft, awaiting approval
+Status: approved 2026-12-21
 Working name: Snowbox (placeholder; final name open)
 Target repo: a new repo (not yet created)
 Related: [Christmas family game ideas](2026-12-18-christmas-family-game-ideas-design.md)
